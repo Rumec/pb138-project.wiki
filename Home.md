@@ -1,5 +1,8 @@
-frontend pustis pomoci **npm run start**
-
+Frontend
+- VS Code:
+- rightclick `pc-configurator-app` 
+- Open in integrated terminal
+- **npm run start**
 -- pozn. to je to stejné, jako když se v `pc-configurator-app/package.json` 
 klikne na *Debug* tady a pak *start*
 ![](https://i.ibb.co/THr1CYY/wiki1.png)
