@@ -1,5 +1,8 @@
 Jak stáhnout tuto dokumentaci:
+
 git clone https://github.com/Rumec/pb138-project.wiki.git
+
+--------------------------------------------------
 
 
 Obecné
