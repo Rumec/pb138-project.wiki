@@ -1,5 +1,6 @@
 Obecné
 - spouštění lze vždy skrze `muj-projekt/package.json` 
+- `npm i`, tj. `npm install` stáhne všechny závislosti (balíčky/packages)
 
 Frontend
 - VS Code:
