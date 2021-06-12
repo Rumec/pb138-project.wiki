@@ -18,6 +18,8 @@
 
 
 - prohlížet lze skrze https://www.pgadmin.org/download/pgadmin-4-windows/
+  - POZOR: Create znamená "Připojit se k ..."
+    - ![](https://i.ibb.co/NrF0Vpv/js5.png)
   - ![](https://i.ibb.co/WtPq4KD/js4.png)
   - v tom ideálně vytvořit tu databázi mydb
   - _TODO:_ zjistit, jestli tabulku `mydb` je třeba vůbec takto zakládat, totiž `prisma generate dev` (viz: **_1. Jak založit tabulky_**) podle dokumentace _"generates the database if it does not exist"_
