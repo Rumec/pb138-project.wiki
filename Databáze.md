@@ -9,6 +9,7 @@
   - takže je třeba databázi rozjet na portu **5432**, v ní mít ve schématu *public* databázi *mydb* a heslo k serveru musí být *mysecretpassword*
 
 - prohlížet lze skrze https://www.pgadmin.org/download/pgadmin-4-windows/
+  - v tom ideálně vytvořit tu databázi mydb
 - pokud je běžící container s Postgre databází, tak potom se k ní lze připojit na portu 5432 (127.0.0.1) pod jménem postgres a heslem mysecretpassword
 
 --------------------------------
