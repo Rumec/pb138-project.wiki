@@ -17,7 +17,7 @@
     - tento connection string typu postgresql definuje/požaduje: ¨
       - databázi `pc-configurator-db`
       - ve schématu `public` (nemusí se uvést, `public` je default)
-      - na adrese `localhost:5432` (127.0.0.1:5432)
+      - na adrese `localhost:5432` (_`127.0.0.1:5432`_)
       - přihlášení: 
         - login `postgres`
         - heslo `mypassword`
