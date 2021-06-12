@@ -12,6 +12,7 @@
       - alternativně lze zkontrolvat pomocí příkazu `docker ps` _(Process Status)_, který vypíše kontejnery
 
 - connection string se nachází v souboru `.env` jako "environment variable" *DATABASE_URL*:
+  - tento connection string se načítá do souboru `schema.prisma` z tohoto souboru `.env` voláním `env("DATABASE_URL")`
   - `DATABASE_URL="postgresql://postgres:mypassword@localhost:5432/pc-configurator-db?schema=public"`
     - tento connection string typu postgresql definuje/požaduje: ¨
       - databázi `pc-configurator-db`
