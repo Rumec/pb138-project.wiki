@@ -36,9 +36,10 @@ _**2. Jak vložit data do databáze (seed)**_ -- toto opakovat vždy při spušt
 
 --------------------------------
 
-## Jak založit tabulky (migrace schématu)
+## Jak založit tabulky a databázi (migrace schématu)
 - spustit `npm run migrate` (to spustí `migrate` z `package.json` tohoto projektu)
   - alternativně: ![](https://i.ibb.co/d5D0H3j/js3.png)
+  - toto založí databázi, pokud neexistuje (`prisma generate dev` _"generates the database if it does not exist"_)
 
 
 
