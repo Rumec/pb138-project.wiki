@@ -25,7 +25,7 @@ dále:
 
 --------------------------------
 
-## Jak založit tabulky (seed)
+## Jak založit tabulky (migrace schématu)
 - spustit `npm run migrate` (to spustí `migrate` z `package.json` tohoto projektu)
   - alternativně: ![](https://i.ibb.co/d5D0H3j/js3.png)
 
