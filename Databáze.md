@@ -32,8 +32,9 @@ další postup:
 
 _**1. Jak založit tabulky**_ 
   - toto jednou při vytvoření databáze v počítači
+
 _**2. Jak vložit data do databáze (seed)**_ 
-  - toto opakovat pro resetování dat v databázi
+  - při potřebě resetování dat v databázi
 
 --------------------------------
 
