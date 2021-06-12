@@ -10,7 +10,7 @@ Frontend
 klikne na *Debug* tady a pak *start*
 ![](https://i.ibb.co/THr1CYY/wiki1.png)
 
-backend se pousti myslim pres **nim start:dev**
+backend se pousti myslim pres **npm start:dev**
 
 mrkni do package.json tam jsou ty skripty napsany vsechny
 
