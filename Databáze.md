@@ -7,3 +7,7 @@ Projekt DB-server
 
 - prohlížet lze skrze https://www.pgadmin.org/download/pgadmin-4-windows/
 - pokud je běžící container s Postgre databází, tak potom se k ní lze připojit na portu 5432 (127.0.0.1) pod jménem postgres a heslem mysecretpassword
+
+--------------------------------
+
+Jak vložit data do databáze (seed)
