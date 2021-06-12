@@ -18,6 +18,12 @@ dále:
 
 --------------------------------
 
+## Jak založit tabulky (seed)
+- spustit `npm run migrate` (to spustí `migrate` z `package.json` tohoto projektu)
+  - alternativně: ![](https://i.ibb.co/d5D0H3j/js3.png)
+
+
+
 ## Jak vložit data do databáze (seed)
 - v package.json spustit `seed`: 
 ![](https://i.ibb.co/vjGYb50/js2.png)
