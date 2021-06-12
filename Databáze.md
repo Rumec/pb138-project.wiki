@@ -31,7 +31,7 @@
 další postup: 
 
 _**1. Jak založit tabulky**_ 
-  - toto jednou při vytvoření databáze v počítači
+  - toto typicky jednou/poprvé pro vytvoření databáze a tabulek v lokálním databázovém serveru typu PostgreSQL
 
 _**2. Jak vložit data do databáze (seed)**_ 
   - při potřebě resetování dat v databázi
