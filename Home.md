@@ -12,5 +12,6 @@ klikne na *Debug* tady a pak *start*
 ![](https://i.ibb.co/THr1CYY/wiki1.png)
 
 Backend
-- to samé akorát **npm start:dev** to spustí v *developer* režimu (asi tam budou nějaké výpisy navíc nebo tak)
+- to samé akorát **npm run start:dev** to spustí v *developer* režimu (asi tam budou nějaké výpisy navíc nebo tak)
+  - ve skutečnosti to udělá to, že podle `DB-server/package.json` to spustí toto: "start:dev": "`ts-node-dev --respawn -- ./src/index.ts`",
 
