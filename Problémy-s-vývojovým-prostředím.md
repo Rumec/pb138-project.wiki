@@ -1,5 +1,5 @@
 Environment variable `DATABASE_URL` not found:
-- spustit `prisma generate`
+- spustit `prisma generate` _(TODO: **proč?**)_
   - to vytvoří jakéhosi _prisma klienta_ **(co to je?)** podle souboru `prisma/schema.prisma`
 
 Nelze spustit prisma generate
