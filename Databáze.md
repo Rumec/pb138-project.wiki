@@ -20,7 +20,7 @@
       - na adrese `localhost:5432`
       - přihlášení: 
         - login `postgres`
-        - heslo `mysecretpassword`
+        - heslo `mypassword`
 
 
 - prohlížet lze skrze program **pgAdmin** (https://www.pgadmin.org/download/pgadmin-4-windows/)
