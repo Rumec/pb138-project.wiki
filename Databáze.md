@@ -3,7 +3,7 @@
 - týká se to backendu, tj. projekt _DB-server_
 
 - je třeba mít PostgreSQL (například skrze Docker) `docker run -p 5432:5432 --name mydb -e POSTGRES_PASSWORD=mysecretpassword -d postgres`
-  - toto vytvoří databázový server se jménem `mydb` **(není to jméno databáze)**
+  - POZOR: toto vytvoří databázový server se jménem `mydb` **(není to jméno databáze)**
 - connection string se nachází v souboru `.env.git` jako "environment variable" *DATABASE_URL*:
   - `DATABASE_URL="postgresql://postgres:mysecretpassword@localhost:5432/mydb?schema=public"`
   - takže je třeba databázi rozjet na portu **5432**, v ní mít ve schématu *public* databázi *mydb* a heslo k serveru musí být *mysecretpassword*
