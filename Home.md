@@ -13,5 +13,5 @@ klikne na *Debug* tady a pak *start*
 
 Backend
 - to samé akorát **npm run start:dev** to spustí v *developer* režimu (asi tam budou nějaké výpisy navíc nebo tak)
-  - ve skutečnosti to udělá to, že podle `DB-server/package.json` to spustí toto: "start:dev": "`ts-node-dev --respawn -- ./src/index.ts`",
+  - ve skutečnosti to udělá to, že podle `DB-server/package.json` to spustí pod aliasem *start:dev* příkaz `ts-node-dev --respawn -- ./src/index.ts`",
 
