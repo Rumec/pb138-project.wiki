@@ -28,9 +28,12 @@
   - ![](https://i.ibb.co/WtPq4KD/js4.png)
 - pokud je běžící container s Postgre databází, tak potom se k ní lze připojit na portu 5432 (127.0.0.1) pod jménem postgres a heslem mysecretpassword
 
-dálší postup: 
-_**1. Jak založit tabulky**_ -- toto jednou při vytvoření databáze v počítači
-_**2. Jak vložit data do databáze (seed)**_ -- toto opakovat vždy při spuštění
+další postup: 
+
+_**1. Jak založit tabulky**_ 
+  - toto jednou při vytvoření databáze v počítači
+_**2. Jak vložit data do databáze (seed)**_ 
+  - toto opakovat pro resetování dat v databázi
 
 --------------------------------
 
