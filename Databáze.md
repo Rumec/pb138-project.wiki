@@ -12,6 +12,10 @@
   - v tom ideálně vytvořit tu databázi mydb
 - pokud je běžící container s Postgre databází, tak potom se k ní lze připojit na portu 5432 (127.0.0.1) pod jménem postgres a heslem mysecretpassword
 
+dále: 
+1. Jak založit tabulky -- toto jednou při vytvoření databáze v počítači
+2. Jak vložit data do databáze (seed) -- toto opakovat vždy při spuštění
+
 --------------------------------
 
 ## Jak vložit data do databáze (seed)
