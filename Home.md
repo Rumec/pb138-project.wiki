@@ -1,4 +1,5 @@
-frontend pustis pomoci **npm start**
+frontend pustis pomoci **npm run start**
+-- pozn. to je to stejné, jako když se v pc-configurator-app/package.json klikne na 
 
 backend se pousti myslim pres **nim start:dev**
 
