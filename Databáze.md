@@ -4,8 +4,7 @@
 
 - je třeba mít nainstalovaný databázový server typu PostgreSQL
   - instalace skrze Docker: `docker run -p 5432:5432 --name pc-configurator-db-server -e POSTGRES_PASSWORD=mypassword -d postgres`
-    - POZOR: 
-      - toto nevytvoří databázi
+      - toto vytvoří default databázi `postgres`
       - použije se default login `postgres`
     - výsledek by měl vypadat takto (Docker desktop): 
       - ![](https://i.ibb.co/q7X1kdk/js6.png)
