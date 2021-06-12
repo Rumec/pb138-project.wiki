@@ -1,4 +1,6 @@
-Projekt DB-server
+## Jak zprovoznit
+
+- týká se to backendu, tj. projekt _DB-server_
 
 - je třeba mít PostgreSQL (například skrze Docker) `docker run -p 5432:5432 --name mydb -e POSTGRES_PASSWORD=mysecretpassword -d postgres`
 - connection string se nachází v souboru `.env.git` jako "environment variable" *DATABASE_URL*:
