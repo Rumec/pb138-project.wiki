@@ -2,12 +2,15 @@
 
 - týká se to backendu, tj. projekt _DB-server_
 
-- je třeba mít PostgreSQL (například skrze Docker) `docker run -p 5432:5432 --name mydb -e POSTGRES_PASSWORD=mysecretpassword -d postgres`
-  - POZOR: toto vytvoří databázový server se jménem `mydb` **(není to jméno databáze)**
+- je třeba mít nainstalovaný databázový server typu PostgreSQL
+  - instalace skrze Docker: `docker run -p 5432:5432 --name pc-configurator-db-server -e POSTGRES_PASSWORD=mypassword -d postgres`
+  - toto nezaloží databázi  
+
 - connection string se nachází v souboru `.env` jako "environment variable" *DATABASE_URL*:
-  - `DATABASE_URL="postgresql://postgres:mysecretpassword@localhost:5432/mydb?schema=public"`
+  - `DATABASE_URL="postgresql://postgres:mypassword@localhost:5432/pc-configurator-db?schema=public"`
     - tento connection string typu postgresql definuje/požaduje: ¨
-      - databázi `mydb` ve schématu `public`
+      - databázi `mydb`
+      - ve schématu `public` (nemusí se uvést, `public` je default)
       - na adrese `localhost:5432`
       - přihlášení: 
         - login `postgres`
