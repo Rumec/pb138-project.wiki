@@ -1,6 +1,6 @@
-frontend pustis pomoci npm start
+frontend pustis pomoci **npm start**
 
-backend se pousti myslim pres nim start:dev
+backend se pousti myslim pres **nim start:dev**
 
-mrknivdo package.json tam jsou ty skripty napsany vsechny
+mrkni do package.json tam jsou ty skripty napsany vsechny
 
