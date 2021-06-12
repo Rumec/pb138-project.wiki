@@ -12,7 +12,7 @@
 - connection string se nachází v souboru `.env` jako "environment variable" *DATABASE_URL*:
   - `DATABASE_URL="postgresql://postgres:mypassword@localhost:5432/pc-configurator-db?schema=public"`
     - tento connection string typu postgresql definuje/požaduje: ¨
-      - databázi `mydb`
+      - databázi `pc-configurator-db`
       - ve schématu `public` (nemusí se uvést, `public` je default)
       - na adrese `localhost:5432`
       - přihlášení: 
