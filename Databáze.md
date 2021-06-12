@@ -23,7 +23,7 @@
 
 
 - prohlížet databázový server lze skrze program **pgAdmin** (https://www.pgadmin.org/download/pgadmin-4-windows/)
-  - POZOR: Create znamená "Připojit se k ..."
+  - POZOR: Create znamená "Přidat připojení k..."
     - ![](https://i.ibb.co/NrF0Vpv/js5.png)
   - ![](https://i.ibb.co/WtPq4KD/js4.png)
 - pokud je běžící container s Postgre databází, tak potom se k ní lze připojit na portu 5432 (127.0.0.1) pod jménem postgres a heslem mysecretpassword
