@@ -1,5 +1,6 @@
 Environment variable `DATABASE_URL` not found:
 - spustit `prisma generate`
+  - to vytvoří jakéhosi _prisma klienta_ **(co to je?)**
 
 Nelze spustit prisma generate
 - nainstalovat `npm install --global prisma`
