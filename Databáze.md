@@ -5,8 +5,9 @@
 - je třeba mít nainstalovaný databázový server typu PostgreSQL
   - instalace skrze Docker: `docker run -p 5432:5432 --name pc-configurator-db-server -e POSTGRES_PASSWORD=mypassword -d postgres`
     - POZOR: toto nezaloží databázi, jen server
-    - výsledek by měl vypadat takto: 
+    - výsledek by měl vypadat takto (Docker desktop): 
       - ![](https://i.ibb.co/q7X1kdk/js6.png)
+      - alternativně lze zkontrolvat pomocí příkazu `docker ps` _(Process Status)_, který vypíše kontejnery
 
 - connection string se nachází v souboru `.env` jako "environment variable" *DATABASE_URL*:
   - `DATABASE_URL="postgresql://postgres:mypassword@localhost:5432/pc-configurator-db?schema=public"`
