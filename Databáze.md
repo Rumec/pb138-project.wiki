@@ -4,3 +4,6 @@ Projekt DB-server
 - connection string se nachází v souboru `.env.git` jako "environment variable" *DATABASE_URL*:
   - `DATABASE_URL="postgresql://postgres:mysecretpassword@localhost:5432/mydb?schema=public"`
   - takže je třeba databázi rozjet na portu **5432**, v ní mít ve schématu *public* databázi *mydb* a heslo k serveru musí být *mysecretpassword*
+
+- prohlížet lze skrze https://www.pgadmin.org/download/pgadmin-4-windows/
+- pokud je běžící container s Postgre databází, tak potom se k ní lze připojit na portu 5432 (127.0.0.1) pod heslem mysecretpassword a db mydb (?)
