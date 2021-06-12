@@ -1,4 +1,4 @@
-## Jak zprovoznit
+## Jak zprovoznit databázi
 
 - týká se to backendu, tj. projekt _DB-server_
 
