@@ -1,5 +1,9 @@
+Jak stáhnout tuto dokumentaci:
+git clone https://github.com/Rumec/pb138-project.wiki.git
+
+
 Obecné
-- spouštění lze vždy skrze `muj-projekt/package.json` 
+- spouštění (ve VS Code) lze vždy skrze soubor `muj-projekt/package.json` 
 - `npm i`, tj. `npm install` stáhne a zkontroluje všechny závislosti (balíčky/packages)
 
 Frontend
