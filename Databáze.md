@@ -13,3 +13,6 @@
 --------------------------------
 
 ## Jak vložit data do databáze (seed)
+- v package.json spustit `seed`: 
+![](https://i.ibb.co/vjGYb50/js2.png)
+- to reálně spustí funkci `main()` v `seed.ts`, která v aktuální verzi vymaže stará data a vloží sample data ze souboru `components/all.ts`
