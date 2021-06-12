@@ -22,12 +22,10 @@
         - heslo `mypassword`
 
 
-- prohlížet lze skrze program **pgAdmin** (https://www.pgadmin.org/download/pgadmin-4-windows/)
+- prohlížet databázový server lze skrze program **pgAdmin** (https://www.pgadmin.org/download/pgadmin-4-windows/)
   - POZOR: Create znamená "Připojit se k ..."
     - ![](https://i.ibb.co/NrF0Vpv/js5.png)
   - ![](https://i.ibb.co/WtPq4KD/js4.png)
-  - v tom ideálně vytvořit tu databázi mydb
-  - _TODO:_ zjistit, jestli tabulku `mydb` je třeba vůbec takto zakládat, totiž `prisma generate dev` (viz: **_1. Jak založit tabulky_**) podle dokumentace _"generates the database if it does not exist"_
 - pokud je běžící container s Postgre databází, tak potom se k ní lze připojit na portu 5432 (127.0.0.1) pod jménem postgres a heslem mysecretpassword
 
 dálší postup: 
@@ -39,7 +37,7 @@ _**2. Jak vložit data do databáze (seed)**_ -- toto opakovat vždy při spušt
 ## Jak založit tabulky a databázi (migrace schématu)
 - spustit `npm run migrate` (to spustí `migrate` z `package.json` tohoto projektu)
   - alternativně: ![](https://i.ibb.co/d5D0H3j/js3.png)
-  - toto založí databázi, pokud neexistuje (`prisma generate dev` _"generates the database if it does not exist"_)
+  - toto založí databázi, pokud neexistuje (`prisma generate dev` (interně zavolaný příkaz) _"generates the database if it does not exist"_)
 
 
 
