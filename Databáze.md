@@ -10,4 +10,4 @@ Projekt DB-server
 
 --------------------------------
 
-#Jak vložit data do databáze (seed)
+## Jak vložit data do databáze (seed)
