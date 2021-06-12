@@ -10,7 +10,7 @@
 
 - prohlížet lze skrze https://www.pgadmin.org/download/pgadmin-4-windows/
   - v tom ideálně vytvořit tu databázi mydb
-  - TODO: zjistit, jestli tabulku `mydb` je třeba vůbec takto zakládat, totiž `prisma generate dev` (viz:_ 1. Jak založit tabulky_) podle dokumentace _"generates the database if it does not exist"_
+  - TODO: zjistit, jestli tabulku `mydb` je třeba vůbec takto zakládat, totiž `prisma generate dev` (viz: **_1. Jak založit tabulky_**) podle dokumentace _"generates the database if it does not exist"_
 - pokud je běžící container s Postgre databází, tak potom se k ní lze připojit na portu 5432 (127.0.0.1) pod jménem postgres a heslem mysecretpassword
 
 dále: 
