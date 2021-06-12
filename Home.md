@@ -1,3 +1,6 @@
+Obecné
+- spouštění lze vždy skrze `muj-projekt/package.json` 
+
 Frontend
 - VS Code:
 - rightclick `pc-configurator-app` 
