@@ -4,6 +4,3 @@
   - ID uživatelů jsou 1 až 30 v čistě založené databázi
 
 - jak testovat: programem Postman nebo Insomnia
-
-Dokumentace API:
-- zatím v `DB-server/index.ts`
