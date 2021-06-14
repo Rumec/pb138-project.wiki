@@ -10,6 +10,15 @@ Note: **All requests require `X-User header`** with value of user ID else `401 U
 - _**category**_ required
 - Errors:
   - category not provided -> 400 Bad Request with status message _"Component category is not defined in the URL."_
+- Output format:
+```
+  {
+  cpu: [  {cpu1}, {cpu2}, ...], 
+  gpu: [  {gpu1}, {gpu2}, ... ],
+  case: [ {case1}, {case2}], ...,
+  ...
+  }
+```
 
 ----------------------------------------
 
@@ -19,6 +28,15 @@ Note: **All requests require `X-User header`** with value of user ID else `401 U
 - `/api/components`
 - Errors:
   - none
+- Output format:
+```
+  {
+  cpu: [  {cpu1}, {cpu2}, ...], 
+  gpu: [  {gpu1}, {gpu2}, ... ],
+  case: [ {case1}, {case2}], ...,
+  ...
+  }
+```
 
 ----------------------------------------
 
