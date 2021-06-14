@@ -49,7 +49,7 @@ Note: **All requests require `X-User header`** with value of user ID else `401 U
 
 ----------------------------------------
 
-### POST login
+### POST user login
 -  Logs in a user (checks credentials and returns user object from database by username if password matches)
 - `/api/user/login?username={username}&password={password}`
 - Errors:
@@ -59,7 +59,7 @@ Note: **All requests require `X-User header`** with value of user ID else `401 U
 
 ----------------------------------------
 
-### POST registration
+### POST user registration
 -  Registers a new user and returns user object (newly created in the database)
 - `/api/user/registration?username={username}&password={password}&passwordConfirm={passwordConfirm}`
 - Errors:
