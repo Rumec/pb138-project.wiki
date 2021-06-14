@@ -1,5 +1,4 @@
-Všechny requesty:
-`X-User header` (posílá se v něm UserId) - povinný (jinak `401 Unauthorized`)
+All requests except `login` and `registration` require `X-User header` with userId else `401 Unauthorized`
 
 ----------------------------------------
 
