@@ -70,10 +70,12 @@ Note: **All requests require `X-User header`** with value of user ID else `401 U
 ----------------------------------------
 
 ### GET order for recapitulation (with all components included and computer with alll components included)
+- `/api/orders/{id}`
 - _**TODO fill documentation from JSdoc in code**_
 
 ----------------------------------------
 
-### POST cancel order
+### PUT cancel order
+- `/api/orders/{id}`
 - _**TODO fill documentation from JSdoc in code**_
 
