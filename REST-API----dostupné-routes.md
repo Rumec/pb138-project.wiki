@@ -1,4 +1,4 @@
-All requests except `login` and `registration` require `X-User header` with userId else `401 Unauthorized`
+Note: **All requests require `X-User header`** with `userId` else `401 Unauthorized` except `login` and `registration`
 
 ----------------------------------------
 
