@@ -67,3 +67,13 @@ Note: **All requests require `X-User header`** with value of user ID else `401 U
   - user with _username_ already exists ->  HTTP `409 Conflict`
   - _password _and _passwordConfirm_ mismatch -> HTTP `422 Unprocessable Entity`
 
+----------------------------------------
+
+### GET order for recapitulation (with all components included and computer with alll components included)
+- _**TODO fill documentation from JSdoc in code**_
+
+----------------------------------------
+
+### POST cancel order
+- _**TODO fill documentation from JSdoc in code**_
+
