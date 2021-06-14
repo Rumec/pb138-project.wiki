@@ -4,12 +4,25 @@ Note: **All requests require `X-User header`** with value of user ID else `401 U
 
 ### GET components by category
 - Retrieves components of all types (+ filtered by category)
+  - returns an object containing the following arrays: _cpu, motherboard, ram, disk, gpu, psu, case, monitor, keyboard, mouse_
 - `/api/components/{category}`
 
 - _**category**_ required
 - Errors:
-  - componentType not provided/invalid -> 400 Bad Request with status message
+  - category not provided -> 400 Bad Request with status message _"Component category is not defined in the URL."_
+
 ----------------------------------------
+
+### GET all components
+- Retrieves all components of all types
+  - returns an object containing the following arrays: _cpu, motherboard, ram, disk, gpu, psu, case, monitor, keyboard, mouse_
+- `/api/components`
+- Errors:
+  - none
+
+----------------------------------------
+
+
 
 ### GET orders
 -  Loads all orders of current user or only specific number of latest orders if query parameter orderCount is provided.
