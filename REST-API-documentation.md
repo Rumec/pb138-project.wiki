@@ -4,7 +4,7 @@ Note: **All requests require `X-User header`** with value of user ID else `401 U
 
 ### GET components by category
 - Retrieves components of all types (+ filtered by category)
-  - returns an object containing the following arrays: _cpu, motherboard, ram, disk, gpu, psu, case, monitor, keyboard, mouse_
+  - returns an object containing the following arrays: _cpu, motherboard, ram, disk, gpu, psu, case, screen, keyboard, mouse_
 - `/api/components/{category}`
 
 - _**category**_ required
